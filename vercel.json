@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/tugas/:folder",
+      "destination": "/tugas/:folder/index.html"
+    },
+    {
+      "source": "/tugas/:folder/",
+      "destination": "/tugas/:folder/index.html"
+    },
+    {
+      "source": "/((?!@vite|@react-refresh|@id|@fs|src/|node_modules/|tugas/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

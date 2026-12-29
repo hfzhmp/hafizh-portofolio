@@ -1,6 +1,18 @@
 {
   "rewrites": [
     {
+      "source": "/tugas/tugas4",
+      "destination": "https://paw-pertemuan-8.vercel.app/"
+    },
+    {
+      "source": "/tugas/tugas4/",
+      "destination": "https://paw-pertemuan-8.vercel.app/"
+    },
+    {
+      "source": "/tugas/tugas4/:path*",
+      "destination": "https://paw-pertemuan-8.vercel.app/:path*"
+    },
+    {
       "source": "/tugas/tugas3",
       "destination": "https://paw-pertemuan-7.vercel.app/"
     },
